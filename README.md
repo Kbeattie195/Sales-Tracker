@@ -1,4 +1,4 @@
-# CART3R SALES
+# Sales Tracker
 
 A responsive, GitHub-ready sales and inventory tracker for your own products.
 
